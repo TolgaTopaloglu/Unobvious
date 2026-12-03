@@ -56,12 +56,9 @@ Güncel bir Claude Code gerekir (2.1.334'te denendi). Mesaj kutusunun üstündek
 
 Her testte bütün yöntemler aynı promptu aldı. Her yöntem ayrı bir oturumda, Claude Opus 5.5 ve medium effort ile bir kez çalıştı (3 Aralık 2026).
 
-| Yöntem | Ne demek? |
-|---|---|
-| **Sadece prompt** | Hiçbir skill kullanılmadı |
-| **Prompt + Unslop** | Site skill'siz yapıldı, sonra [Unslop](https://github.com/heydamir/unslop) ile AI izleri temizlendi |
-| **Unobvious** | Site bu plugin ile yapıldı |
-| **Unobvious + Ponytail** | Site bu plugin ile, Ponytail açıkken yapıldı |
+![Yöntemler. Sadece prompt: hiçbir skill kullanılmadı. Prompt + Unslop: site skill'siz yapıldı, sonra Unslop ile AI izleri temizlendi. Unobvious: site bu plugin ile yapıldı. Unobvious + Ponytail: site bu plugin ile, Ponytail açıkken yapıldı](benchmark/img/yontemler-tablo.svg)
+
+Kullanılan diğer plugin'ler: [Unslop](https://github.com/heydamir/unslop), [Ponytail](https://github.com/DietrichGebert/ponytail).
 
 ### Özet
 
@@ -139,6 +136,8 @@ Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Ü
 
 ![Test 2 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: sadece prompt 3.33 dolar, Unobvious 5.96 dolar, Unobvious + Ponytail 4.57 dolar](benchmark/img/test2-maliyet.svg)
 
+![Test 2 maliyet tablosu. Sayıların metin hâli "Nasıl ölçüldü?" bölümünde](benchmark/img/test2-tablo.svg)
+
 Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okuduğu 40.974 token'ı yeniden yazdı. Bu fark ($0.32) çıkarılınca maliyeti $4.25 olur, Unobvious'a göre düşüş de %23 yerine %29.
 
 ### Nasıl ölçüldü?
@@ -169,13 +168,17 @@ Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okudu
 
 | Yöntem | Aşama | Maliyet | Süre | Çıktı token | API isteği |
 |---|---|--:|--:|--:|--:|
-| Sadece prompt | Toplam | $3.33 | 10.5 dk | 72,057 | 15 |
-| Unobvious | Toplam | $5.96 | 34.5 dk | 119,157 | 34 |
-| Unobvious + Ponytail | Toplam | $4.57 | 16.2 dk | 87,000 | 20 |
+| Sadece prompt | Tek tur | $3.33 | 10.5 dk | 72,057 | 15 |
+| Unobvious | Tek tur | $5.96 | 34.5 dk | 119,157 | 34 |
+| Unobvious + Ponytail | Tek tur | $4.57 | 16.2 dk | 87,000 | 20 |
 
 </details>
 
 Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` tabloları ve grafikleri yeniden üretir.
+
+## Gelecek planı
+
+**Kendi token ve süre optimizasyonu.** İleride Unobvious'a, Ponytail'in yaptığına benzer yerleşik bir optimizasyon sistemi eklemek istiyorum. Amaç, tasarım kalitesini düşürmeden daha az token harcamak ve siteyi daha kısa sürede bitirmek. Henüz yapılmadı. O zamana kadar [Ponytail ile birlikte](#ponytail-ile-birlikte) kullanılabilir.
 
 ## Fotoğraflar
 
