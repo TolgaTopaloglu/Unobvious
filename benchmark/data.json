@@ -1,7 +1,7 @@
 [
  {
   "test": "test1",
-  "yontem": "Prompt + unslop",
+  "yontem": "Prompt + Unslop",
   "asamalar": [
    {
     "ad": "Prompt",
@@ -16,7 +16,7 @@
     }
    },
    {
-    "ad": "unslop turu",
+    "ad": "Unslop turu",
     "istek": 9,
     "sure_sn": 117,
     "token": {
@@ -73,18 +73,18 @@
  },
  {
   "test": "test2",
-  "yontem": "ponytail + Unobvious",
+  "yontem": "Sadece prompt",
   "asamalar": [
    {
     "ad": "Tek tur",
-    "istek": 20,
-    "sure_sn": 970,
+    "istek": 15,
+    "sure_sn": 631,
     "token": {
-     "girdi": 46,
+     "girdi": 34,
      "cache_yazma_5dk": 0,
-     "cache_yazma_1sa": 277103,
-     "cache_okuma": 3075871,
-     "cikti": 87000
+     "cache_yazma_1sa": 181050,
+     "cache_okuma": 2219785,
+     "cikti": 72057
     }
    }
   ]
@@ -109,18 +109,18 @@
  },
  {
   "test": "test2",
-  "yontem": "Sadece prompt",
+  "yontem": "Unobvious + Ponytail",
   "asamalar": [
    {
     "ad": "Tek tur",
-    "istek": 15,
-    "sure_sn": 631,
+    "istek": 20,
+    "sure_sn": 970,
     "token": {
-     "girdi": 34,
+     "girdi": 46,
      "cache_yazma_5dk": 0,
-     "cache_yazma_1sa": 181050,
-     "cache_okuma": 2219785,
-     "cikti": 72057
+     "cache_yazma_1sa": 277103,
+     "cache_okuma": 3075871,
+     "cikti": 87000
     }
    }
   ]
