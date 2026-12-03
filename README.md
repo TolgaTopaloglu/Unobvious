@@ -108,7 +108,7 @@ Ekran görüntüleri sitelerin son hâlidir. Unobvious tarafı, eleştirmen rapo
 
 <details><summary>Aşama aşama maliyet</summary>
 
-![Test 1 maliyet grafiği: Prompt + Unslop 2.13 dolar, Unobvious 5.73 dolar](benchmark/img/test1-maliyet.png)
+![Test 1 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: Prompt + Unslop 2.13 dolar, Unobvious 5.73 dolar](benchmark/img/test1-maliyet.svg)
 
 | Yöntem | Aşama | Maliyet | Süre | API isteği | Çıktı token |
 |---|---|--:|--:|--:|--:|
@@ -152,7 +152,7 @@ Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Ü
 
 <details><summary>Ayrıntılı maliyet</summary>
 
-![Test 2 maliyet grafiği: sadece prompt 3.33 dolar, Unobvious 5.96 dolar, Unobvious + Ponytail 4.57 dolar](benchmark/img/test2-maliyet.png)
+![Test 2 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: sadece prompt 3.33 dolar, Unobvious 5.96 dolar, Unobvious + Ponytail 4.57 dolar](benchmark/img/test2-maliyet.svg)
 
 | Yöntem | Maliyet | Süre | API isteği | Çıktı token |
 |---|--:|--:|--:|--:|
@@ -174,7 +174,7 @@ Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okudu
 - **Görüntüler:** 1440 px genişlikte Chrome ile alındı. Mobil görünüm karşılaştırılmadı.
 - **Ad:** Testler sırasında plugin'in adı `pro-web-design` idi (sürüm 0.3.0). Tablolarda ve görsellerde yeni adıyla geçiyor.
 
-Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` maliyet tablolarını ve grafikleri yeniden üretir (matplotlib gerekir).
+Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` maliyet tablolarını ve grafikleri yeniden üretir.
 
 ## Fotoğraflar
 

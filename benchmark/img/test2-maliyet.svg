@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
+<defs><linearGradient id="g"><stop stop-color="#7fe0f5"/><stop offset=".5" stop-color="#b69cff"/><stop offset="1" stop-color="#ff9fd6"/></linearGradient></defs>
+<rect width="960" height="650" rx="14" fill="#100f0d"/>
+<text x="48" y="52" font-size="14" letter-spacing="3" fill="#9a9184">TEST 2 · ARAÇ KİRALAMA · OPUS 5.5</text>
+<text x="48" y="94" font-size="29" font-weight="700" fill="#ece5d8">Aynı prompt. Ponytail, <tspan fill="url(#g)">Unobvious</tspan>’un</text>
+<text x="48" y="132" font-size="29" font-weight="700" fill="#ece5d8">maliyetini %23, süresini %53 düşürdü.</text>
+<text x="48" y="209.5" font-size="17" font-weight="700" fill="#ece5d8">Maliyet</text>
+<rect x="210" y="170" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="184" font-size="14" font-weight="400" fill="#9a9184">$3.33 · %100</text>
+<rect x="210" y="195" width="272.5" height="18" rx="4" fill="url(#g)"/><text x="494.5" y="209" font-size="14" font-weight="700" fill="#ece5d8">$5.96 · %179</text>
+<rect x="210" y="220" width="209.1" height="18" rx="4" fill="#ece5d8"/><text x="431.1" y="234" font-size="14" font-weight="700" fill="#ece5d8">$4.57 · %137</text>
+<text x="48" y="308.5" font-size="17" font-weight="700" fill="#ece5d8">Süre</text>
+<rect x="210" y="269" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="283" font-size="14" font-weight="400" fill="#9a9184">10.5 dk · %100</text>
+<rect x="210" y="294" width="500.0" height="18" rx="4" fill="url(#g)"/><text x="722.0" y="308" font-size="14" font-weight="700" fill="#ece5d8">34.5 dk · %328</text>
+<rect x="210" y="319" width="234.4" height="18" rx="4" fill="#ece5d8"/><text x="456.4" y="333" font-size="14" font-weight="700" fill="#ece5d8">16.2 dk · %154</text>
+<text x="48" y="407.5" font-size="17" font-weight="700" fill="#ece5d8">Çıktı token</text>
+<rect x="210" y="368" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="382" font-size="14" font-weight="400" fill="#9a9184">72,057 · %100</text>
+<rect x="210" y="393" width="252.2" height="18" rx="4" fill="url(#g)"/><text x="474.2" y="407" font-size="14" font-weight="700" fill="#ece5d8">119,157 · %165</text>
+<rect x="210" y="418" width="184.1" height="18" rx="4" fill="#ece5d8"/><text x="406.1" y="432" font-size="14" font-weight="700" fill="#ece5d8">87,000 · %121</text>
+<text x="48" y="506.5" font-size="17" font-weight="700" fill="#ece5d8">API isteği</text>
+<rect x="210" y="467" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="481" font-size="14" font-weight="400" fill="#9a9184">15 · %100</text>
+<rect x="210" y="492" width="345.6" height="18" rx="4" fill="url(#g)"/><text x="567.6" y="506" font-size="14" font-weight="700" fill="#ece5d8">34 · %227</text>
+<rect x="210" y="517" width="203.3" height="18" rx="4" fill="#ece5d8"/><text x="425.3" y="531" font-size="14" font-weight="700" fill="#ece5d8">20 · %133</text>
+<rect x="48" y="574" width="14" height="14" rx="3" fill="#575046"/><text x="70" y="586" font-size="14" fill="#ece5d8">Sadece prompt</text>
+<rect x="221" y="574" width="14" height="14" rx="3" fill="url(#g)"/><text x="243" y="586" font-size="14" fill="#ece5d8">Unobvious</text>
+<rect x="358" y="574" width="14" height="14" rx="3" fill="#ece5d8"/><text x="380" y="586" font-size="14" fill="#ece5d8">Unobvious + Ponytail</text>
+<text x="48" y="620" font-size="13" fill="#9a9184">Sadece prompt = %100. Kısa çubuk daha iyi. Her yöntem bir kez çalıştı.</text></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 550" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
+<defs><linearGradient id="g"><stop stop-color="#7fe0f5"/><stop offset=".5" stop-color="#b69cff"/><stop offset="1" stop-color="#ff9fd6"/></linearGradient></defs>
+<rect width="960" height="550" rx="14" fill="#100f0d"/>
+<text x="48" y="52" font-size="14" letter-spacing="3" fill="#9a9184">TEST 1 · KAHVE DÜKKÂNI · OPUS 5.5</text>
+<text x="48" y="94" font-size="29" font-weight="700" fill="#ece5d8">Aynı prompt. <tspan fill="url(#g)">Unobvious</tspan>’un maliyeti</text>
+<text x="48" y="132" font-size="29" font-weight="700" fill="#ece5d8">2,7 katına, süresi 7,8 katına çıktı.</text>
+<text x="48" y="197.0" font-size="17" font-weight="700" fill="#ece5d8">Maliyet</text>
+<rect x="210" y="170" width="64.4" height="18" rx="4" fill="#575046"/><text x="286.4" y="184" font-size="14" font-weight="400" fill="#9a9184">$2.13 · %100</text>
+<rect x="210" y="195" width="173.6" height="18" rx="4" fill="url(#g)"/><text x="395.6" y="209" font-size="14" font-weight="700" fill="#ece5d8">$5.73 · %269</text>
+<text x="48" y="271.0" font-size="17" font-weight="700" fill="#ece5d8">Süre</text>
+<rect x="210" y="244" width="64.4" height="18" rx="4" fill="#575046"/><text x="286.4" y="258" font-size="14" font-weight="400" fill="#9a9184">4.4 dk · %100</text>
+<rect x="210" y="269" width="500.0" height="18" rx="4" fill="url(#g)"/><text x="722.0" y="283" font-size="14" font-weight="700" fill="#ece5d8">34.3 dk · %776</text>
+<text x="48" y="345.0" font-size="17" font-weight="700" fill="#ece5d8">Çıktı token</text>
+<rect x="210" y="318" width="64.4" height="18" rx="4" fill="#575046"/><text x="286.4" y="332" font-size="14" font-weight="400" fill="#9a9184">25,366 · %100</text>
+<rect x="210" y="343" width="221.6" height="18" rx="4" fill="url(#g)"/><text x="443.6" y="357" font-size="14" font-weight="700" fill="#ece5d8">87,276 · %344</text>
+<text x="48" y="419.0" font-size="17" font-weight="700" fill="#ece5d8">API isteği</text>
+<rect x="210" y="392" width="64.4" height="18" rx="4" fill="#575046"/><text x="286.4" y="406" font-size="14" font-weight="400" fill="#9a9184">17 · %100</text>
+<rect x="210" y="417" width="166.7" height="18" rx="4" fill="url(#g)"/><text x="388.7" y="431" font-size="14" font-weight="700" fill="#ece5d8">44 · %259</text>
+<rect x="48" y="474" width="14" height="14" rx="3" fill="#575046"/><text x="70" y="486" font-size="14" fill="#ece5d8">Prompt + Unslop</text>
+<rect x="239" y="474" width="14" height="14" rx="3" fill="url(#g)"/><text x="261" y="486" font-size="14" fill="#ece5d8">Unobvious</text>
+<text x="48" y="520" font-size="13" fill="#9a9184">Prompt + Unslop = %100. Kısa çubuk daha iyi. Her yöntem bir kez çalıştı.</text></svg>
