@@ -1,0 +1,11 @@
+{
+  "name": "unobvious",
+  "owner": { "name": "unobvious" },
+  "plugins": [
+    {
+      "name": "unobvious",
+      "source": "./",
+      "description": "Ana fikri kilit bölümlere işleyen, bilgi uydurmayan web tasarımı ve bağımsız eleştirmen."
+    }
+  ]
+}
