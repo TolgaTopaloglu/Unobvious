@@ -2,23 +2,27 @@
 
 Akla ilk gelen fikri eleyen, AI yapımı gibi durmayan web siteleri tasarlayan Claude Code plugin'i.
 
-![Test 2 ilk ekran: ponytail + Unobvious, Unobvious, sadece prompt](benchmark/img/test2-ilk-ekran.webp)
+![Aynı prompt, üç sonuç: sadece prompt, Unobvious, Unobvious + Ponytail](benchmark/img/test2-ilk-ekran.webp)
 
-## Ne yapar?
+*Aynı prompt, üç sonuç. Ayrıntılar [karşılaştırma testlerinde](#karşılaştırma-testleri).*
 
-- **İlk fikri eler.** Önce herkesin bulacağı fikri yazar, sonra gerçekten farklı en az iki fikir üretip birini seçer.
-- **Fikri dozunda kullanır.** Fikir ilk ekranı ve iki üç bölümü kurar, kalanlar sade kalır.
-- **Bilgi uydurmaz.** Örnek fiyat ve yorumları sayfada "örnek" diye işaretler.
-- **Gerçek görsel kullanır.** Fotoğraf yoksa lisansı uygun stok fotoğraf bulur ve kaynağını yazar.
-- **Zevkini hatırlar.** Tercihlerini ve daha önce kullandığı fikirleri `~/.claude/unobvious/` klasöründe tutar, aynısını tekrar etmez.
-- **Sonuca bakar.** Siteyi tarayıcıda farklı genişliklerde açar ve kısa bir test listesinden geçirir.
+## Nasıl çalışır?
+
+1. **Seni hatırlar.** Tercihlerini ve daha önce kullandığı fikirleri okur, aynısını tekrar etmez.
+2. **İlk fikri eler.** Herkesin bulacağı fikri yazar, sonra gerçekten farklı en az iki fikir üretip birini seçer.
+3. **Fikri dozunda kullanır.** Fikir ilk ekranı ve iki üç bölümü kurar, kalan bölümler sade kalır.
+4. **Gerçek içerikle doldurur.** Lisansı uygun fotoğraf bulur, kaynağını yazar. Bilgi uydurmaz, örnek fiyat ve yorumları "örnek" diye işaretler.
+5. **Sonuca bakar.** Siteyi tarayıcıda farklı genişliklerde açar, test listesinden geçirir ve bulduğu hataları düzeltir.
 
 ## Kurulum
 
-Claude Code içinde:
+Claude Code içinde sırayla:
 
 ```text
 /plugin marketplace add TolgaTopaloglu/Unobvious
+```
+
+```text
 /plugin install unobvious@unobvious
 ```
 
@@ -26,42 +30,60 @@ Güncel bir Claude Code gerekir (2.1.334'te denendi). Mesaj kutusunun üstündek
 
 ## Kullanım
 
-Skill yalnızca komutu yazınca çalışır:
+**1. Siteyi yaptır.** Skill yalnızca bu komutu yazınca çalışır:
 
 ```text
 /unobvious:unobvious Kadıköy'de küçük bir kahve dükkânı için tek sayfalık site yap
 ```
 
-Biten sayfayı bağımsız bir alt ajana inceletmek için:
+**2. İstersen eleştirt.** Bağımsız bir alt ajan biten sayfayı inceler ve sorunları raporlar. Onayın olmadan bir şey değiştirmez:
 
 ```text
 /unobvious:design-critic
 ```
 
-# Karşılaştırma testleri
+**3. Beğendiğini söyle.** Geri bildirimin `~/.claude/unobvious/preferences.md` dosyasına eklenir, sonraki siteler ona göre başlar.
 
-Testler sırasında plugin'in adı `pro-web-design` idi (sürüm 0.3.0). Aşağıdaki tablolarda ve görsellerde yeni adıyla geçiyor.
+### Ponytail ile birlikte
 
-Aynı prompt, farklı skill'ler. Her yöntem ayrı bir Claude Code oturumunda çalıştı (Claude Opus 5.5, effort medium, 3 Aralık 2026).
+[Ponytail](https://github.com/DietrichGebert/ponytail), Claude'un daha az kod yazmasını sağlayan ayrı bir plugin'dir. Zorunlu değildir. Testimizde Unobvious'un maliyetini ve süresini düşürdü. Kuruluysa siteyi yaptırmadan önce aç:
 
-| Test | Yöntem | Ölçülen maliyet | Düzeltilmiş maliyet | Süre (ölçülen) |
-|---|---|--:|--:|--:|
-| 1. Kahve dükkânı | Prompt + unslop | **$2.13** | $2.13 | 4.4 dk |
-| | Unobvious (eleştirmen ve düzeltmeler dahil) | **$5.73** | $3.51 | 34.3 dk |
-| 2. Araç kiralama | Sadece prompt | **$3.33** | $3.33 | 10.5 dk |
-| | ponytail + Unobvious | **$4.57** | $4.25 | 16.2 dk |
-| | Unobvious | **$5.96** | $5.96 | 34.5 dk |
+```text
+/ponytail:ponytail full
+```
 
-Düzeltilmiş maliyet, oturumlar arasındaki iki eşitsizliği çıkarır:
+## Karşılaştırma testleri
 
-- **Test 1, Unobvious:** eleştirmen ($0.93) ve düzeltme turları ($1.28) sayılmadı, yalnızca ilk sürüm kaldı. Ekran görüntüleri ise düzeltmelerden sonraki, $5.73 tutan hali gösterir.
-- **Test 2, ponytail + Unobvious:** oturum cache boşken başladı. Diğerlerinin cache'ten okuduğu 40.974 token'ı yeniden yazdı: 40.974 × ($8 − $0.20) / 1M = $0.32.
+Her testte bütün yöntemler aynı promptu aldı. Her yöntem ayrı bir oturumda, Claude Opus 5.5 ve medium effort ile bir kez çalıştı (3 Aralık 2026).
 
-Grafikler ve aşağıdaki tablolar ölçülen maliyeti gösterir.
+| Yöntem | Ne demek? |
+|---|---|
+| **Sadece prompt** | Hiçbir skill kullanılmadı |
+| **Prompt + Unslop** | Site skill'siz yapıldı, sonra [Unslop](https://github.com/heydamir/unslop) ile AI izleri temizlendi |
+| **Unobvious** | Site bu plugin ile yapıldı |
+| **Unobvious + Ponytail** | Site bu plugin ile, Ponytail açıkken yapıldı |
 
-## Test 1: Lale Kahve
+### Özet
 
-Tek sayfalık kahve dükkânı sitesi. Prompt + unslop ile Unobvious karşılaştırması.
+| Test | Yöntem | Maliyet | Süre |
+|---|---|--:|--:|
+| 1. Kahve dükkânı | Prompt + Unslop | $2.13 | 4.4 dk |
+| | Unobvious, ilk sürüm | $3.51 | 21.2 dk |
+| | Unobvious, eleştiri ve düzeltmelerle | $5.73 | 34.3 dk |
+| 2. Araç kiralama | Sadece prompt | $3.33 | 10.5 dk |
+| | Unobvious | $5.96 | 34.5 dk |
+| | Unobvious + Ponytail | $4.57 | 16.2 dk |
+
+- **Unobvious daha pahalı ve daha yavaş.** Test 2'de sadece promptun 1,8 katı tuttu. Karşılığında farklı bir fikir ve gerçek fotoğraflar geldi.
+- **Ponytail farkı azalttı.** Test 2'de Unobvious'un maliyetini %23, süresini %53 düşürdü.
+
+### Test 1: Lale Kahve
+
+Tek sayfalık kahve dükkânı sitesi.
+
+![Test 1 ilk ekran: solda Prompt + Unslop, sağda Unobvious](benchmark/img/test1-ilk-ekran.webp)
+
+Ekran görüntüleri sitelerin son hâlidir. Unobvious tarafı, eleştirmen raporundan sonra iki düzeltme turu daha aldı.
 
 <details><summary>Prompt</summary>
 
@@ -78,33 +100,43 @@ Tek sayfalık kahve dükkânı sitesi. Prompt + unslop ile Unobvious karşılaş
 
 </details>
 
-![Test 1 ilk ekran: solda prompt + unslop, sağda Unobvious](benchmark/img/test1-ilk-ekran.webp)
+<details><summary>Tam sayfa görüntüsü</summary>
 
-<details><summary>Tam sayfa</summary>
-
-![Test 1 tam sayfa: solda prompt + unslop, sağda Unobvious](benchmark/img/test1-tam-sayfa.webp)
+![Test 1 tam sayfa: solda Prompt + Unslop, sağda Unobvious](benchmark/img/test1-tam-sayfa.webp)
 
 </details>
 
-### Maliyet
+<details><summary>Aşama aşama maliyet</summary>
 
-![Test 1 maliyet grafiği: prompt + unslop 2.13 dolar, Unobvious 5.73 dolar](benchmark/img/test1-maliyet.png)
+![Test 1 maliyet grafiği: Prompt + Unslop 2.13 dolar, Unobvious 5.73 dolar](benchmark/img/test1-maliyet.png)
 
 | Yöntem | Aşama | Maliyet | Süre | API isteği | Çıktı token |
 |---|---|--:|--:|--:|--:|
-| Prompt + unslop | Prompt | $1.09 | 2.5 dk | 8 | 14,590 |
-| | unslop turu | $1.03 | 1.9 dk | 9 | 10,776 |
+| Prompt + Unslop | Prompt | $1.09 | 2.5 dk | 8 | 14,590 |
+| | Unslop turu | $1.03 | 1.9 dk | 9 | 10,776 |
 | | **Toplam** | **$2.13** | **4.4 dk** | **17** | **25,366** |
 | Unobvious | İlk sürüm | $3.51 | 21.2 dk | 26 | 51,596 |
 | | Tasarım eleştirmeni | $0.93 | 2.8 dk | 10 | 18,536 |
 | | Düzeltme turları | $1.28 | 10.3 dk | 8 | 17,144 |
 | | **Toplam** | **$5.73** | **34.3 dk** | **44** | **87,276** |
 
-Ekran görüntüleri oturumların son halidir. Unobvious tarafı eleştirmen raporundan sonra iki düzeltme turu daha aldı; eleştirmensiz ilk sürümün maliyeti $3.51.
+</details>
 
-## Test 2: premium araç kiralama
+### Test 2: Premium araç kiralama
 
-Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Üç yöntem de tek promptla, düzeltme turu olmadan çalıştı.
+Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Üç yöntem de tek promptla, düzeltme turu olmadan çalıştı. İlk ekranlar [sayfanın başında](#unobvious).
+
+**Araç listesi**
+
+![Test 2 araç listesi: sadece prompt, Unobvious, Unobvious + Ponytail](benchmark/img/test2-arac-listesi.webp)
+
+**Araç detayı (Porsche 911)**
+
+![Test 2 araç detayı: sadece prompt, Unobvious, Unobvious + Ponytail](benchmark/img/test2-arac-detayi.webp)
+
+**Rezervasyon**
+
+![Test 2 rezervasyon: sadece prompt, Unobvious, Unobvious + Ponytail](benchmark/img/test2-rezervasyon.webp)
 
 <details><summary>Prompt</summary>
 
@@ -112,47 +144,38 @@ Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Ü
 
 </details>
 
-**İlk ekran**
+<details><summary>Tam sayfa görüntüsü</summary>
 
-![Test 2 ilk ekran: ponytail + Unobvious, Unobvious, sadece prompt](benchmark/img/test2-ilk-ekran.webp)
-
-**Araç listesi**
-
-![Test 2 araç listesi: ponytail + Unobvious, Unobvious, sadece prompt](benchmark/img/test2-arac-listesi.webp)
-
-**Araç detayı (Porsche 911)**
-
-![Test 2 araç detayı: ponytail + Unobvious, Unobvious, sadece prompt](benchmark/img/test2-arac-detayi.webp)
-
-**Rezervasyon**
-
-![Test 2 rezervasyon: ponytail + Unobvious, Unobvious, sadece prompt](benchmark/img/test2-rezervasyon.webp)
-
-<details><summary>Ana sayfa, tam boy</summary>
-
-![Test 2 tam sayfa: ponytail + Unobvious, Unobvious, sadece prompt](benchmark/img/test2-tam-sayfa.webp)
+![Test 2 tam sayfa: sadece prompt, Unobvious, Unobvious + Ponytail](benchmark/img/test2-tam-sayfa.webp)
 
 </details>
 
-### Maliyet
+<details><summary>Ayrıntılı maliyet</summary>
 
-![Test 2 maliyet grafiği: ponytail + Unobvious 4.57 dolar, Unobvious 5.96 dolar, sadece prompt 3.33 dolar](benchmark/img/test2-maliyet.png)
+![Test 2 maliyet grafiği: sadece prompt 3.33 dolar, Unobvious 5.96 dolar, Unobvious + Ponytail 4.57 dolar](benchmark/img/test2-maliyet.png)
 
 | Yöntem | Maliyet | Süre | API isteği | Çıktı token |
 |---|--:|--:|--:|--:|
-| ponytail + Unobvious | **$4.57** | 16.2 dk | 20 | 87,000 |
-| Unobvious | **$5.96** | 34.5 dk | 34 | 119,157 |
-| Sadece prompt | **$3.33** | 10.5 dk | 15 | 72,057 |
+| Sadece prompt | $3.33 | 10.5 dk | 15 | 72,057 |
+| Unobvious | $5.96 | 34.5 dk | 34 | 119,157 |
+| Unobvious + Ponytail | $4.57 | 16.2 dk | 20 | 87,000 |
 
-Ponytail eklemek Unobvious'un ölçülen maliyetini %23, süresini %53 düşürdü. Cache farkı çıkarılınca maliyet düşüşü %29 olur ($4.25).
+Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okuduğu 40.974 token'ı yeniden yazdı. Bu fark ($0.32) çıkarılınca maliyeti $4.25 olur, Unobvious'a göre düşüş de %23 yerine %29.
 
-## Nasıl ölçüldü
+</details>
 
-- Maliyet, oturum kayıtlarındaki token sayıları ile Claude Opus 5.5 API liste fiyatından hesaplandı (1M token: girdi $4, çıktı $20, cache okuma $0.20, 5 dk cache yazma $5, 1 saat cache yazma $8). Abonelikte ödenen tutar değildir.
-- Alt ajan (tasarım eleştirmeni) dahildir. Claude Code'un kendi kaydettiği toplam, test 2'deki Unobvious oturumunda bu hesapla aynı; üç oturumda ise oturum kaydında görünmeyen istekler yüzünden $0.17 ile $0.32 arası daha yüksek. Ponytail oturumunda böyle bir kayıt yok.
-- Süre, Claude'un çalıştığı zamandır; kullanıcının mesajları arasındaki bekleme sayılmaz.
-- Ponytail, "ponytail + Unobvious" dışındaki oturumlarda kapatıldı.
-- Ekran görüntüleri 1440 px genişlikte Chrome ile alındı. Mobil görünüm karşılaştırılmadı.
-- **Her yöntem bir kez çalıştı.** Aynı prompt tekrar çalışınca maliyet ve tasarım değişir; sonuçlar örnektir, ortalama değil.
+### Nasıl ölçüldü?
 
-Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` tabloları ve grafikleri yeniden üretir (matplotlib gerekir). Siteler kurgusal demodur; fotoğraf kaynakları [CREDITS.md](benchmark/CREDITS.md) içinde.
+- **Tek deneme:** Her yöntem bir kez çalıştı. Aynı prompt tekrar çalışınca maliyet ve tasarım değişir; sonuçlar örnektir, ortalama değil.
+- **Maliyet:** Oturum kayıtlarındaki token sayıları ile Claude Opus 5.5 API liste fiyatından hesaplandı; alt ajan dahildir. Abonelikte ödenen tutar değildir. 1M token fiyatları: girdi $4, çıktı $20, önbellek okuma $0.20, 5 dakikalık önbellek yazma $5, 1 saatlik önbellek yazma $8.
+- **Hata payı:** Claude Code'un kendi kaydettiği toplam, test 2'deki Unobvious oturumunda bu hesapla aynı. Üç oturumda, kayıtta görünmeyen istekler yüzünden $0.17 ile $0.32 arası daha yüksek. Ponytail oturumunda böyle bir kayıt yok.
+- **Süre:** Claude'un çalıştığı zamandır, kullanıcının mesajları arasındaki bekleme sayılmaz.
+- **Ponytail:** "Unobvious + Ponytail" dışındaki oturumlarda kapalıydı.
+- **Görüntüler:** 1440 px genişlikte Chrome ile alındı. Mobil görünüm karşılaştırılmadı.
+- **Ad:** Testler sırasında plugin'in adı `pro-web-design` idi (sürüm 0.3.0). Tablolarda ve görsellerde yeni adıyla geçiyor.
+
+Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` maliyet tablolarını ve grafikleri yeniden üretir (matplotlib gerekir).
+
+## Fotoğraflar
+
+Testlerdeki siteler kurgusal demodur. Ekran görüntülerindeki fotoğrafların kaynakları ve lisansları [CREDITS.md](benchmark/CREDITS.md) içinde.

@@ -33,7 +33,7 @@ CC BY-SA 4.0 lisanslı fotoğrafları içeren görseller (`img/test2-*.webp`) ay
 - [Leather car interior (Unsplash)](https://commons.wikimedia.org/wiki/File:Leather_car_interior_%28Unsplash%29.jpg): Pietro De Grandi peter_mc_greats, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - [Someone handing a key over](https://commons.wikimedia.org/wiki/File:Someone_handing_a_key_over.jpg): @kaboompics, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 
-## Test 2, ponytail + Unobvious (Unsplash)
+## Test 2, Unobvious + Ponytail (Unsplash)
 
 - [Tiago Ferreira](https://unsplash.com/@tiago_f_ferreira)
 - [sdmk](https://unsplash.com/@sdmk)
