@@ -1,26 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
-<defs><linearGradient id="g"><stop stop-color="#7fe0f5"/><stop offset=".5" stop-color="#b69cff"/><stop offset="1" stop-color="#ff9fd6"/></linearGradient></defs>
-<rect width="960" height="650" rx="14" fill="#100f0d"/>
-<text x="48" y="52" font-size="14" letter-spacing="3" fill="#9a9184">TEST 2 · ARAÇ KİRALAMA · OPUS 5.5</text>
-<text x="48" y="94" font-size="29" font-weight="700" fill="#ece5d8">Aynı prompt. Ponytail, <tspan fill="url(#g)">Unobvious</tspan>’un</text>
-<text x="48" y="132" font-size="29" font-weight="700" fill="#ece5d8">maliyetini %23, süresini %53 düşürdü.</text>
-<text x="48" y="209.5" font-size="17" font-weight="700" fill="#ece5d8">Maliyet</text>
-<rect x="210" y="170" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="184" font-size="14" font-weight="400" fill="#9a9184">$3.33 · %100</text>
-<rect x="210" y="195" width="272.5" height="18" rx="4" fill="url(#g)"/><text x="494.5" y="209" font-size="14" font-weight="700" fill="#ece5d8">$5.96 · %179</text>
-<rect x="210" y="220" width="209.1" height="18" rx="4" fill="#ece5d8"/><text x="431.1" y="234" font-size="14" font-weight="700" fill="#ece5d8">$4.57 · %137</text>
-<text x="48" y="308.5" font-size="17" font-weight="700" fill="#ece5d8">Süre</text>
-<rect x="210" y="269" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="283" font-size="14" font-weight="400" fill="#9a9184">10.5 dk · %100</text>
-<rect x="210" y="294" width="500.0" height="18" rx="4" fill="url(#g)"/><text x="722.0" y="308" font-size="14" font-weight="700" fill="#ece5d8">34.5 dk · %328</text>
-<rect x="210" y="319" width="234.4" height="18" rx="4" fill="#ece5d8"/><text x="456.4" y="333" font-size="14" font-weight="700" fill="#ece5d8">16.2 dk · %154</text>
-<text x="48" y="407.5" font-size="17" font-weight="700" fill="#ece5d8">Çıktı token</text>
-<rect x="210" y="368" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="382" font-size="14" font-weight="400" fill="#9a9184">72,057 · %100</text>
-<rect x="210" y="393" width="252.2" height="18" rx="4" fill="url(#g)"/><text x="474.2" y="407" font-size="14" font-weight="700" fill="#ece5d8">119,157 · %165</text>
-<rect x="210" y="418" width="184.1" height="18" rx="4" fill="#ece5d8"/><text x="406.1" y="432" font-size="14" font-weight="700" fill="#ece5d8">87,000 · %121</text>
-<text x="48" y="506.5" font-size="17" font-weight="700" fill="#ece5d8">API isteği</text>
-<rect x="210" y="467" width="152.5" height="18" rx="4" fill="#575046"/><text x="374.5" y="481" font-size="14" font-weight="400" fill="#9a9184">15 · %100</text>
-<rect x="210" y="492" width="345.6" height="18" rx="4" fill="url(#g)"/><text x="567.6" y="506" font-size="14" font-weight="700" fill="#ece5d8">34 · %227</text>
-<rect x="210" y="517" width="203.3" height="18" rx="4" fill="#ece5d8"/><text x="425.3" y="531" font-size="14" font-weight="700" fill="#ece5d8">20 · %133</text>
-<rect x="48" y="574" width="14" height="14" rx="3" fill="#575046"/><text x="70" y="586" font-size="14" fill="#ece5d8">Sadece prompt</text>
-<rect x="221" y="574" width="14" height="14" rx="3" fill="url(#g)"/><text x="243" y="586" font-size="14" fill="#ece5d8">Unobvious</text>
-<rect x="358" y="574" width="14" height="14" rx="3" fill="#ece5d8"/><text x="380" y="586" font-size="14" fill="#ece5d8">Unobvious + Ponytail</text>
-<text x="48" y="620" font-size="13" fill="#9a9184">Sadece prompt = %100. Kısa çubuk daha iyi. Her yöntem bir kez çalıştı.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="608" viewBox="0 0 960 608" font-family="Bahnschrift,'DIN Alternate','Avenir Next','Segoe UI',system-ui,sans-serif">
+<rect width="960" height="608" rx="10" fill="#12302a"/>
+<text x="40.0" y="58" font-size="29" font-weight="700" text-anchor="start" fill="#f3f7ef">Araç kiralama: <tspan fill="#f0653f">Ponytail</tspan>, Unobvious’un</text>
+<text x="40.0" y="94" font-size="29" font-weight="700" text-anchor="start" fill="#f3f7ef">maliyetini %23, süresini %53 düşürdü</text>
+<path d="M40 128h420" stroke="#2d544b"/>
+<text x="40.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">Maliyet</text>
+<text x="40.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Sadece prompt</text>
+<path d="M40 194h130.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-130.3z" fill="#64857a"/>
+<text x="184.3" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">$3.33<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
+<text x="40.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
+<path d="M40 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
+<text x="290.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">$5.96<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">1,8 kat</tspan></text>
+<text x="40.0" y="281" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious + Ponytail</text>
+<path d="M40 290h180.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-180.2z" fill="#f0653f"/>
+<text x="234.2" y="304" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">$4.57<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">1,4 kat</tspan></text>
+<path d="M500 128h420" stroke="#2d544b"/>
+<text x="500.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">Süre</text>
+<text x="500.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Sadece prompt</text>
+<path d="M500 194h69.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-69.2z" fill="#64857a"/>
+<text x="583.2" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">10.5 dk<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
+<text x="500.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
+<path d="M500 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
+<text x="750.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">34.5 dk<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">3,3 kat</tspan></text>
+<text x="500.0" y="281" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious + Ponytail</text>
+<path d="M500 290h108.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-108.5z" fill="#f0653f"/>
+<text x="622.5" y="304" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">16.2 dk<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">1,5 kat</tspan></text>
+<path d="M40 348h420" stroke="#2d544b"/>
+<text x="40.0" y="378" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">Çıktı token</text>
+<text x="40.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Sadece prompt</text>
+<path d="M40 414h141.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-141.1z" fill="#64857a"/>
+<text x="195.1" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">72,057<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
+<text x="40.0" y="453" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
+<path d="M40 462h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
+<text x="290.0" y="476" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">119,157<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">1,7 kat</tspan></text>
+<text x="40.0" y="501" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious + Ponytail</text>
+<path d="M40 510h171.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-171.2z" fill="#f0653f"/>
+<text x="225.2" y="524" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">87,000<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">1,2 kat</tspan></text>
+<path d="M500 348h420" stroke="#2d544b"/>
+<text x="500.0" y="378" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">API isteği</text>
+<text x="500.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Sadece prompt</text>
+<path d="M500 414h101.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.9z" fill="#64857a"/>
+<text x="615.9" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">15<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
+<text x="500.0" y="453" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
+<path d="M500 462h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
+<text x="750.0" y="476" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">34<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">2,3 kat</tspan></text>
+<text x="500.0" y="501" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious + Ponytail</text>
+<path d="M500 510h137.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-137.2z" fill="#f0653f"/>
+<text x="651.2" y="524" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">20<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">1,3 kat</tspan></text>
+<text x="40.0" y="582" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Kısa çubuk daha iyi. “Kat” değerleri Sadece prompt yöntemine göre. Her yöntem bir kez çalıştı.</text>
+</svg>
