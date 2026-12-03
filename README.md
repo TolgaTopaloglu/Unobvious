@@ -65,14 +65,9 @@ Her testte bütün yöntemler aynı promptu aldı. Her yöntem ayrı bir oturumd
 
 ### Özet
 
-| Test | Yöntem | Maliyet | Süre |
-|---|---|--:|--:|
-| 1. Kahve dükkânı | Prompt + Unslop | $2.13 | 4.4 dk |
-| | Unobvious, ilk sürüm | $3.51 | 21.2 dk |
-| | Unobvious, eleştiri ve düzeltmelerle | $5.73 | 34.3 dk |
-| 2. Araç kiralama | Sadece prompt | $3.33 | 10.5 dk |
-| | Unobvious | $5.96 | 34.5 dk |
-| | Unobvious + Ponytail | $4.57 | 16.2 dk |
+![Özet tablosu. Kahve dükkânı: Prompt + Unslop 2.13 dolar, 4.4 dk; Unobvious ilk sürüm 3.51 dolar, 21.2 dk; düzeltilmiş hâli 5.73 dolar, 34.3 dk. Araç kiralama: Sadece prompt 3.33 dolar, 10.5 dk; Unobvious 5.96 dolar, 34.5 dk; Unobvious + Ponytail 4.57 dolar, 16.2 dk](benchmark/img/ozet-tablo.svg)
+
+"Düzeltilmiş hâli", tasarım eleştirmeninin raporundan sonra yapılan iki düzeltme turunu da içerir.
 
 - **Unobvious daha pahalı ve daha yavaş.** Test 2'de sadece promptun 1,8 katı tuttu. Karşılığında farklı bir fikir ve gerçek fotoğraflar geldi.
 - **Ponytail farkı azalttı.** Test 2'de Unobvious'un maliyetini %23, süresini %53 düşürdü.
@@ -110,15 +105,7 @@ Ekran görüntüleri sitelerin son hâlidir. Unobvious tarafı, eleştirmen rapo
 
 ![Test 1 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: Prompt + Unslop 2.13 dolar, Unobvious 5.73 dolar](benchmark/img/test1-maliyet.svg)
 
-| Yöntem | Aşama | Maliyet | Süre | API isteği | Çıktı token |
-|---|---|--:|--:|--:|--:|
-| Prompt + Unslop | Prompt | $1.09 | 2.5 dk | 8 | 14,590 |
-| | Unslop turu | $1.03 | 1.9 dk | 9 | 10,776 |
-| | **Toplam** | **$2.13** | **4.4 dk** | **17** | **25,366** |
-| Unobvious | İlk sürüm | $3.51 | 21.2 dk | 26 | 51,596 |
-| | Tasarım eleştirmeni | $0.93 | 2.8 dk | 10 | 18,536 |
-| | Düzeltme turları | $1.28 | 10.3 dk | 8 | 17,144 |
-| | **Toplam** | **$5.73** | **34.3 dk** | **44** | **87,276** |
+![Test 1 aşama aşama maliyet tablosu. Sayıların metin hâli "Nasıl ölçüldü?" bölümünde](benchmark/img/test1-tablo.svg)
 
 ### Test 2: Premium araç kiralama
 
@@ -152,12 +139,6 @@ Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Ü
 
 ![Test 2 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: sadece prompt 3.33 dolar, Unobvious 5.96 dolar, Unobvious + Ponytail 4.57 dolar](benchmark/img/test2-maliyet.svg)
 
-| Yöntem | Maliyet | Süre | API isteği | Çıktı token |
-|---|--:|--:|--:|--:|
-| Sadece prompt | $3.33 | 10.5 dk | 15 | 72,057 |
-| Unobvious | $5.96 | 34.5 dk | 34 | 119,157 |
-| Unobvious + Ponytail | $4.57 | 16.2 dk | 20 | 87,000 |
-
 Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okuduğu 40.974 token'ı yeniden yazdı. Bu fark ($0.32) çıkarılınca maliyeti $4.25 olur, Unobvious'a göre düşüş de %23 yerine %29.
 
 ### Nasıl ölçüldü?
@@ -170,7 +151,31 @@ Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okudu
 - **Görüntüler:** 1440 px genişlikte Chrome ile alındı. Mobil görünüm karşılaştırılmadı.
 - **Ad:** Testler sırasında plugin'in adı `pro-web-design` idi (sürüm 0.3.0). Tablolarda ve görsellerde yeni adıyla geçiyor.
 
-Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` maliyet tablolarını ve grafikleri yeniden üretir.
+<details><summary>Tabloların metin hâli</summary>
+
+**1. Kahve dükkânı**
+
+| Yöntem | Aşama | Maliyet | Süre | Çıktı token | API isteği |
+|---|---|--:|--:|--:|--:|
+| Prompt + Unslop | Prompt | $1.09 | 2.5 dk | 14,590 | 8 |
+| Prompt + Unslop | Unslop turu | $1.03 | 1.9 dk | 10,776 | 9 |
+| Prompt + Unslop | Toplam | $2.13 | 4.4 dk | 25,366 | 17 |
+| Unobvious | İlk sürüm | $3.51 | 21.2 dk | 51,596 | 26 |
+| Unobvious | Tasarım eleştirmeni | $0.93 | 2.8 dk | 18,536 | 10 |
+| Unobvious | Düzeltme turları | $1.28 | 10.3 dk | 17,144 | 8 |
+| Unobvious | Toplam | $5.73 | 34.3 dk | 87,276 | 44 |
+
+**2. Araç kiralama**
+
+| Yöntem | Aşama | Maliyet | Süre | Çıktı token | API isteği |
+|---|---|--:|--:|--:|--:|
+| Sadece prompt | Toplam | $3.33 | 10.5 dk | 72,057 | 15 |
+| Unobvious | Toplam | $5.96 | 34.5 dk | 119,157 | 34 |
+| Unobvious + Ponytail | Toplam | $4.57 | 16.2 dk | 87,000 | 20 |
+
+</details>
+
+Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/charts.py` tabloları ve grafikleri yeniden üretir.
 
 ## Fotoğraflar
 

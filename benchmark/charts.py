@@ -1,4 +1,4 @@
-"""data.json'daki token sayılarından maliyeti hesaplar, tabloyu yazar ve grafikleri çizer: python charts.py"""
+"""data.json'daki token sayılarından maliyeti hesaplar, grafikleri ve tabloları çizer, tabloların metin hâlini yazar: python charts.py"""
 import json
 import re
 from pathlib import Path
@@ -6,8 +6,9 @@ from pathlib import Path
 HERE = Path(__file__).parent
 # Claude Opus 5.5 API liste fiyatı, 1 milyon token başına dolar
 PRICE = {"girdi": 4, "cache_yazma_5dk": 5, "cache_yazma_1sa": 8, "cache_okuma": 0.2, "cikti": 20}
-FILL = {"Unobvious": "url(#g)", "Unobvious + Ponytail": "#ece5d8"}  # diğerleri: kıyas noktası
-BASE, INK, MUTED = "#575046", "#ece5d8", "#9a9184"
+COLOR = {"Unobvious": "#ffc233", "Unobvious + Ponytail": "#f0653f"}  # diğerleri: kıyas noktası
+BASE, BG, BAND, LINE = "#64857a", "#12302a", "#1b4038", "#2d544b"
+INK, MUTED = "#f3f7ef", "#a9c0b7"
 METRICS = [("Maliyet", lambda a: cost(a["token"]), lambda v: f"${v:.2f}"),
            ("Süre", lambda a: a["sure_sn"], lambda v: f"{v / 60:.1f} dk"),
            ("Çıktı token", lambda a: a["token"]["cikti"], lambda v: f"{v:,}"),
@@ -22,34 +23,61 @@ def total(run):
     return sum(cost(a["token"]) for a in run["asamalar"])
 
 
-def chart(runs, kicker, title, out):
-    """Dört ölçüyü ilk yönteme göre (%100) çizer. title: satırlar, vurgulu parça *yıldız* arasında."""
-    values = [[sum(f(a) for a in r["asamalar"]) for r in runs] for _, f, _ in METRICS]
-    scale = 500 / max(v / row[0] for row in values for v in row)
-    group = 25 * len(runs) + 24
-    bottom = 178 + group * len(METRICS)
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{bottom + 76}" viewBox="0 0 960 {bottom + 76}" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
-<defs><linearGradient id="g"><stop stop-color="#7fe0f5"/><stop offset=".5" stop-color="#b69cff"/><stop offset="1" stop-color="#ff9fd6"/></linearGradient></defs>
-<rect width="960" height="{bottom + 76}" rx="14" fill="#100f0d"/>
-<text x="48" y="52" font-size="14" letter-spacing="3" fill="{MUTED}">{kicker}</text>''']
-    for i, line in enumerate(title):
-        line = re.sub(r"\*(.+?)\*", r'<tspan fill="url(#g)">\1</tspan>', line)
-        svg.append(f'<text x="48" y="{94 + 38 * i}" font-size="29" font-weight="700" fill="{INK}">{line}</text>')
-    for m, ((name, _, fmt), row) in enumerate(zip(METRICS, values)):
-        top = 170 + group * m
-        svg.append(f'<text x="48" y="{top + 12.5 * len(runs) + 2}" font-size="17" font-weight="700" fill="{INK}">{name}</text>')
-        for i, (run, v) in enumerate(zip(runs, row)):
-            y, w = top + 25 * i, v / row[0] * scale
-            svg.append(f'<rect x="210" y="{y}" width="{w:.1f}" height="18" rx="4" fill="{FILL.get(run["yontem"], BASE)}"/>'
-                       f'<text x="{222 + w:.1f}" y="{y + 14}" font-size="14" font-weight="{700 if i else 400}" fill="{INK if i else MUTED}">'
-                       f'{fmt(v)} · %{v / row[0] * 100:.0f}</text>')
-    x = 48
-    for run in runs:
-        svg.append(f'<rect x="{x}" y="{bottom}" width="14" height="14" rx="3" fill="{FILL.get(run["yontem"], BASE)}"/>'
-                   f'<text x="{x + 22}" y="{bottom + 12}" font-size="14" fill="{INK}">{run["yontem"]}</text>')
-        x += 56 + 9 * len(run["yontem"])
-    svg.append(f'<text x="48" y="{bottom + 46}" font-size="13" fill="{MUTED}">{runs[0]["yontem"]} = %100. Kısa çubuk daha iyi. Her yöntem bir kez çalıştı.</text></svg>')
-    (HERE / "img" / out).write_text("\n".join(svg), encoding="utf-8")
+def card(height, body, out):
+    (HERE / "img" / out).write_text(
+        f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}" font-family="Bahnschrift,'DIN Alternate','Avenir Next','Segoe UI',system-ui,sans-serif">
+<rect width="960" height="{height}" rx="10" fill="{BG}"/>
+''' + "\n".join(body) + "\n</svg>\n", encoding="utf-8", newline="\n")
+
+
+def text(x, y, value, size=16, fill=INK, bold=False, end=False):
+    weight, anchor = 700 if bold else 400, "end" if end else "start"
+    return f'<text x="{x:.1f}" y="{y}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{fill}">{value}</text>'
+
+
+def bar(x, y, w, h, color):
+    return f'<path d="M{x} {y}h{w - 4:.1f}a4 4 0 0 1 4 4v{h - 8}a4 4 0 0 1 -4 4h-{w - 4:.1f}z" fill="{color}"/>'
+
+
+def chart(runs, title, out):
+    """Her ölçü ayrı panelde, kendi biriminde ve sıfırdan başlar. title: vurgulu parça [renk|metin] biçiminde."""
+    panel = 50 + 48 * len(runs)
+    body = [text(40, 58 + 36 * i, re.sub(r"\[(.+?)\|(.+?)\]", r'<tspan fill="\1">\2</tspan>', line), 29, bold=True)
+            for i, line in enumerate(title)]
+    for m, (name, f, fmt) in enumerate(METRICS):
+        x, y = 40 + 460 * (m % 2), 128 + (panel + 26) * (m // 2)
+        values = [sum(f(a) for a in r["asamalar"]) for r in runs]
+        body += [f'<path d="M{x} {y}h420" stroke="{LINE}"/>', text(x, y + 30, name, 19, bold=True)]
+        for i, (run, v) in enumerate(zip(runs, values)):
+            top, w = y + 48 + 48 * i, v / max(values) * 240
+            times = f"  {v / values[0]:.1f} kat".replace(".", ",") if i else ""
+            body += [text(x, top + 9, run["yontem"], 14, MUTED), bar(x, top + 18, w, 16, COLOR.get(run["yontem"], BASE)),
+                     text(x + w + 10, top + 32, f'{fmt(v)}<tspan font-size="14" font-weight="400" fill="{MUTED}" dx="8">{times.strip()}</tspan>', 18, bold=True)]
+    bottom = 128 + 2 * (panel + 26)
+    body.append(text(40, bottom + 14, f"Kısa çubuk daha iyi. “Kat” değerleri {runs[0]['yontem']} yöntemine göre. Her yöntem bir kez çalıştı.", 14, MUTED))
+    card(bottom + 40, body, out)
+
+
+def table(head, columns, groups, out):
+    """groups: (başlık, satırlar); satır: (ad, renk, kalın mı, değerler). columns: (ad, sağ kenar, biçim, çubuk genişliği)."""
+    body = [text(40, 40, head[0], 15, MUTED), text(210, 40, head[1], 15, MUTED)]
+    body += [text(right, 40, name, 15, MUTED, end=True) for name, right, _, _ in columns]
+    peak = [max(row[3][c] for _, rows in groups for row in rows) for c in range(len(columns))]
+    y = 60
+    for name, rows in groups:
+        body.append(f'<path d="M0 {y}h960" stroke="{LINE}"/>')
+        for i, (label, color, bold, values) in enumerate(rows):
+            if bold and len(rows) > 1:
+                body.append(f'<rect x="190" y="{y}" width="770" height="44" fill="{BAND}"/>')
+            if i == 0:
+                body.append(text(40, y + 28, name, 17, bold=True))
+            body.append(text(210, y + 28, label, 16, bold=bold))
+            for c, (v, (_, right, fmt, width)) in enumerate(zip(values, columns)):
+                if width:
+                    body.append(bar(right - 80 - width, y + 15, v / peak[c] * width, 14, color))
+                body.append(text(right, y + 28, fmt(v), 17, bold=bold, end=True))
+            y += 44
+    card(y + 14, body, out)
 
 
 if __name__ == "__main__":
@@ -58,15 +86,31 @@ if __name__ == "__main__":
     pro2 = next(r for r in data if r["test"] == "test2" and r["yontem"] == "Unobvious")
     assert abs(total(pro2) - 5.9576946) < 1e-6
 
-    for test, kicker, title in (
-        ("test1", "TEST 1 · KAHVE DÜKKÂNI · OPUS 5.5", ["Aynı prompt. *Unobvious*’un maliyeti", "2,7 katına, süresi 7,8 katına çıktı."]),
-        ("test2", "TEST 2 · ARAÇ KİRALAMA · OPUS 5.5", ["Aynı prompt. Ponytail, *Unobvious*’un", "maliyetini %23, süresini %53 düşürdü."])):
+    money, minutes, tokens, requests = (fmt for _, _, fmt in METRICS)
+    sums = lambda stages: [sum(f(a) for a in stages) for _, f, _ in METRICS]
+    detail = [("Maliyet", 590, money, 100), ("Süre", 690, minutes, 0), ("Çıktı token", 815, tokens, 0), ("API isteği", 920, requests, 0)]
+    yellow, coral = COLOR.values()
+    summary = []
+    for test, name, title in (
+            ("test1", "1. Kahve dükkânı", [f"Kahve dükkânı: [{yellow}|Unobvious]’un maliyeti", "2,7 katına, süresi 7,8 katına çıktı"]),
+            ("test2", "2. Araç kiralama", [f"Araç kiralama: [{coral}|Ponytail], Unobvious’un", "maliyetini %23, süresini %53 düşürdü"])):
         runs = [r for r in data if r["test"] == test]
-        chart(runs, kicker, title, f"{test}-maliyet.svg")
-        print(f"\n{test}\n| Yöntem | Aşama | Maliyet | Süre | API isteği | Çıktı token |\n|---|---|--:|--:|--:|--:|")
+        chart(runs, title, f"{test}-maliyet.svg")
+        groups, short = [], []
         for r in runs:
-            rows = r["asamalar"] if len(r["asamalar"]) > 1 else []
-            for a in rows:
-                print(f"| {r['yontem']} | {a['ad']} | ${cost(a['token']):.2f} | {a['sure_sn'] / 60:.1f} dk | {a['istek']} | {a['token']['cikti']:,} |")
-            s = lambda f: sum(f(a) for a in r["asamalar"])
-            print(f"| **{r['yontem']}** | **Toplam** | **${total(r):.2f}** | **{s(lambda a: a['sure_sn']) / 60:.1f} dk** | **{s(lambda a: a['istek'])}** | **{s(lambda a: a['token']['cikti']):,}** |")
+            color, stages = COLOR.get(r["yontem"], BASE), r["asamalar"]
+            rows = [(a["ad"], color, False, sums([a])) for a in stages] if len(stages) > 1 else []
+            groups.append((r["yontem"], rows + [("Toplam", color, True, sums(stages))]))
+            if len(stages) > 2:  # eleştiri ve düzeltme turu alan oturum: özette ilk sürümü de göster
+                short += [(r["yontem"] + ", ilk sürüm", color, False, sums(stages[:1])[:2]),
+                          (r["yontem"] + ", düzeltilmiş hâli", color, False, sums(stages)[:2])]
+            else:
+                short.append((r["yontem"], color, False, sums(stages)[:2]))
+        summary.append((name, short))
+        if test == "test1":  # test 2 tek turdu, aşaması yok; grafik aynı sayıları zaten gösteriyor
+            table(("Yöntem", "Aşama"), detail, groups, "test1-tablo.svg")
+        print(f"\n**{name}**\n\n| Yöntem | Aşama | Maliyet | Süre | Çıktı token | API isteği |\n|---|---|--:|--:|--:|--:|")
+        for method, rows in groups:
+            for label, _, _, v in rows:
+                print(f"| {method} | {label} | " + " | ".join(f(x) for f, x in zip((money, minutes, tokens, requests), v)) + " |")
+    table(("Test", "Yöntem"), [("Maliyet", 690, money, 110), ("Süre", 920, minutes, 110)], summary, "ozet-tablo.svg")
