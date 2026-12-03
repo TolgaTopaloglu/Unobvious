@@ -2,14 +2,15 @@
 
 Ekran görüntüleri aşağıdaki fotoğrafları içerir; fotoğraflar sitelerde kırpıldı veya düzenlendi.
 CC BY-SA 4.0 lisanslı fotoğrafları içeren görseller (`img/test2-*.webp`) aynı lisansla paylaşılır.
+Free Art License lisanslı tramvay fotoğrafını içeren `img/test1-tam-sayfa.webp` de Free Art License ile paylaşılır.
 
 ## Test 1, Unobvious
 
 - Laleler: [Jacob Marrel lale albümü, Rijksmuseum RP-T-1950-266](https://commons.wikimedia.org/wiki/File:Album_met_voorstellingen_van_tulpen_Tulpenboek,_RP-T-1950-266.jpg), CC0
-- 1637 kataloğu: P. Cos, "Admiral Verijck", kamu malı
-- Filtre kahve: Bex Walton, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-- Tramvay: A. Savin, [Free Art License](https://artlibre.org/licence/lal/en/)
-- Çekirdekler: nousnou iwasaki, CC0. Espresso: Nathan Dumlao, CC0. Cortado: Lizzie, CC0
+- 1637 kataloğu: P. Cos, [Admiral Verijck](https://commons.wikimedia.org/wiki/File:Admiral_Verijck_%28van_der_Eijck%29.jpg), kamu malı
+- Filtre kahve: [Kenyan Coffee Collective V60 pourover at The Penny Drop, Fitzrovia, London](https://commons.wikimedia.org/wiki/File:Kenyan_Coffee_Collective_V60_pourover_at_The_Penny_Drop,_Fitzrovia,_London_%2837547966872%29.jpg), Bex Walton, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- Tramvay: [Istanbul asv2021-11 img51 Nostalgic tram T3](https://commons.wikimedia.org/wiki/File:Istanbul_asv2021-11_img51_Nostalgic_tram_T3.jpg), A. Savin, [Free Art License](https://artlibre.org/licence/lal/en/)
+- Çekirdekler: [nousnou iwasaki](https://commons.wikimedia.org/wiki/File:Nousnou_iwasaki_2015_%28Unsplash%29.jpg), CC0. Espresso: Nathan Dumlao, CC0. Cortado: [Lizzie](https://commons.wikimedia.org/wiki/File:Moon_coffee_%28Unsplash%29.jpg), CC0
 
 ## Test 2, Unobvious (Wikimedia Commons)
 

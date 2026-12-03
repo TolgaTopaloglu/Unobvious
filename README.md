@@ -106,7 +106,7 @@ Ekran görüntüleri sitelerin son hâlidir. Unobvious tarafı, eleştirmen rapo
 
 </details>
 
-<details><summary>Aşama aşama maliyet</summary>
+#### Maliyet ve süre
 
 ![Test 1 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: Prompt + Unslop 2.13 dolar, Unobvious 5.73 dolar](benchmark/img/test1-maliyet.svg)
 
@@ -119,8 +119,6 @@ Ekran görüntüleri sitelerin son hâlidir. Unobvious tarafı, eleştirmen rapo
 | | Tasarım eleştirmeni | $0.93 | 2.8 dk | 10 | 18,536 |
 | | Düzeltme turları | $1.28 | 10.3 dk | 8 | 17,144 |
 | | **Toplam** | **$5.73** | **34.3 dk** | **44** | **87,276** |
-
-</details>
 
 ### Test 2: Premium araç kiralama
 
@@ -150,7 +148,7 @@ Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Ü
 
 </details>
 
-<details><summary>Ayrıntılı maliyet</summary>
+#### Maliyet ve süre
 
 ![Test 2 maliyet, süre, çıktı token ve API isteği grafiği. Maliyet: sadece prompt 3.33 dolar, Unobvious 5.96 dolar, Unobvious + Ponytail 4.57 dolar](benchmark/img/test2-maliyet.svg)
 
@@ -161,8 +159,6 @@ Arama, filtre, araç özellikleri, sigorta ve rezervasyon akışı olan site. Ü
 | Unobvious + Ponytail | $4.57 | 16.2 dk | 20 | 87,000 |
 
 Ponytail oturumu önbellek boşken başladı ve diğerlerinin önbellekten okuduğu 40.974 token'ı yeniden yazdı. Bu fark ($0.32) çıkarılınca maliyeti $4.25 olur, Unobvious'a göre düşüş de %23 yerine %29.
-
-</details>
 
 ### Nasıl ölçüldü?
 
@@ -178,4 +174,10 @@ Token sayıları [data.json](benchmark/data.json) içinde. `python benchmark/cha
 
 ## Fotoğraflar
 
-Testlerdeki siteler kurgusal demodur. Ekran görüntülerindeki fotoğrafların kaynakları ve lisansları [CREDITS.md](benchmark/CREDITS.md) içinde.
+Testlerdeki siteler kurgusal demodur. Fotoğraflar sitelerde kırpıldı veya düzenlendi. İsim belirtmeyi şart koşan lisanslardaki fotoğrafların sahipleri:
+
+- **Test 1:** Bex Walton ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)), A. Savin ([Free Art License](https://artlibre.org/licence/lal/en/))
+- **Test 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/):** Alexander Migl, Dinkun Chen, JoachimKohler-HB, Ethan Llamas, LuvsMG481, Thesupermat, Dosseman, REHBER0770
+- **Test 2, diğer:** Huseyinakbas63 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Shadowgate ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/))
+
+Tam liste ve kaynak bağlantıları, isim şartı olmayan fotoğraflarla birlikte [CREDITS.md](benchmark/CREDITS.md) içinde.
