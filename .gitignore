@@ -1,0 +1,4 @@
+# Claude Code writes these per machine; they list the local user's connected tools.
+.claude-plugin/types/
+*.log
+.DS_Store

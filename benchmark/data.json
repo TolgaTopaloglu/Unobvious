@@ -1,0 +1,128 @@
+[
+ {
+  "test": "test1",
+  "yontem": "Prompt + unslop",
+  "asamalar": [
+   {
+    "ad": "Prompt",
+    "istek": 8,
+    "sure_sn": 148,
+    "token": {
+     "girdi": 18,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 81700,
+     "cache_okuma": 745839,
+     "cikti": 14590
+    }
+   },
+   {
+    "ad": "unslop turu",
+    "istek": 9,
+    "sure_sn": 117,
+    "token": {
+     "girdi": 22,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 65632,
+     "cache_okuma": 1452172,
+     "cikti": 10776
+    }
+   }
+  ]
+ },
+ {
+  "test": "test1",
+  "yontem": "Unobvious",
+  "asamalar": [
+   {
+    "ad": "İlk sürüm",
+    "istek": 26,
+    "sure_sn": 1273,
+    "token": {
+     "girdi": 58,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 211307,
+     "cache_okuma": 3940753,
+     "cikti": 51596
+    }
+   },
+   {
+    "ad": "Tasarım eleştirmeni",
+    "istek": 10,
+    "sure_sn": 167,
+    "token": {
+     "girdi": 24,
+     "cache_yazma_5dk": 62373,
+     "cache_yazma_1sa": 6531,
+     "cache_okuma": 991286,
+     "cikti": 18536
+    }
+   },
+   {
+    "ad": "Düzeltme turları",
+    "istek": 8,
+    "sure_sn": 617,
+    "token": {
+     "girdi": 20,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 60619,
+     "cache_okuma": 2280288,
+     "cikti": 17144
+    }
+   }
+  ]
+ },
+ {
+  "test": "test2",
+  "yontem": "ponytail + Unobvious",
+  "asamalar": [
+   {
+    "ad": "Tek tur",
+    "istek": 20,
+    "sure_sn": 970,
+    "token": {
+     "girdi": 46,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 277103,
+     "cache_okuma": 3075871,
+     "cikti": 87000
+    }
+   }
+  ]
+ },
+ {
+  "test": "test2",
+  "yontem": "Unobvious",
+  "asamalar": [
+   {
+    "ad": "Tek tur",
+    "istek": 34,
+    "sure_sn": 2069,
+    "token": {
+     "girdi": 74,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 283265,
+     "cache_okuma": 6540693,
+     "cikti": 119157
+    }
+   }
+  ]
+ },
+ {
+  "test": "test2",
+  "yontem": "Sadece prompt",
+  "asamalar": [
+   {
+    "ad": "Tek tur",
+    "istek": 15,
+    "sure_sn": 631,
+    "token": {
+     "girdi": 34,
+     "cache_yazma_5dk": 0,
+     "cache_yazma_1sa": 181050,
+     "cache_okuma": 2219785,
+     "cikti": 72057
+    }
+   }
+  ]
+ }
+]
