@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
 <defs><linearGradient id="g"><stop stop-color="#7fe0f5"/><stop offset=".5" stop-color="#b69cff"/><stop offset="1" stop-color="#ff9fd6"/></linearGradient></defs>
 <rect width="960" height="650" rx="14" fill="#100f0d"/>
 <text x="48" y="52" font-size="14" letter-spacing="3" fill="#9a9184">TEST 2 · ARAÇ KİRALAMA · OPUS 5.5</text>

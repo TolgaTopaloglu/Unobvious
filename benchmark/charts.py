@@ -28,7 +28,7 @@ def chart(runs, kicker, title, out):
     scale = 500 / max(v / row[0] for row in values for v in row)
     group = 25 * len(runs) + 24
     bottom = 178 + group * len(METRICS)
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 {bottom + 76}" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
+    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{bottom + 76}" viewBox="0 0 960 {bottom + 76}" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace">
 <defs><linearGradient id="g"><stop stop-color="#7fe0f5"/><stop offset=".5" stop-color="#b69cff"/><stop offset="1" stop-color="#ff9fd6"/></linearGradient></defs>
 <rect width="960" height="{bottom + 76}" rx="14" fill="#100f0d"/>
 <text x="48" y="52" font-size="14" letter-spacing="3" fill="{MUTED}">{kicker}</text>''']
