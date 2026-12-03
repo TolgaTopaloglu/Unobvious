@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="512" viewBox="0 0 960 512" font-family="Bahnschrift,'DIN Alternate','Avenir Next','Segoe UI',system-ui,sans-serif">
-<rect width="960" height="512" rx="10" fill="#12302a"/>
-<text x="40.0" y="58" font-size="29" font-weight="700" text-anchor="start" fill="#f3f7ef">Kahve dükkânı: <tspan fill="#ffc233">Unobvious</tspan>’un maliyeti</text>
-<text x="40.0" y="94" font-size="29" font-weight="700" text-anchor="start" fill="#f3f7ef">2,7 katına, süresi 7,8 katına çıktı</text>
-<path d="M40 128h420" stroke="#2d544b"/>
-<text x="40.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">Maliyet</text>
-<text x="40.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Prompt + Unslop</text>
-<path d="M40 194h85.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-85.1z" fill="#64857a"/>
-<text x="139.1" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">$2.13<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
-<text x="40.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
-<path d="M40 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
-<text x="290.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">$5.73<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">2,7 kat</tspan></text>
-<path d="M500 128h420" stroke="#2d544b"/>
-<text x="500.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">Süre</text>
-<text x="500.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Prompt + Unslop</text>
-<path d="M500 194h26.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-26.9z" fill="#64857a"/>
-<text x="540.9" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">4.4 dk<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
-<text x="500.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
-<path d="M500 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
-<text x="750.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">34.3 dk<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">7,8 kat</tspan></text>
-<path d="M40 300h420" stroke="#2d544b"/>
-<text x="40.0" y="330" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">Çıktı token</text>
-<text x="40.0" y="357" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Prompt + Unslop</text>
-<path d="M40 366h65.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-65.8z" fill="#64857a"/>
-<text x="119.8" y="380" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">25,366<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
-<text x="40.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
-<path d="M40 414h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
-<text x="290.0" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">87,276<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">3,4 kat</tspan></text>
-<path d="M500 300h420" stroke="#2d544b"/>
-<text x="500.0" y="330" font-size="19" font-weight="700" text-anchor="start" fill="#f3f7ef">API isteği</text>
-<text x="500.0" y="357" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Prompt + Unslop</text>
-<path d="M500 366h88.7a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-88.7z" fill="#64857a"/>
-<text x="602.7" y="380" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">17<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8"></tspan></text>
-<text x="500.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Unobvious</text>
-<path d="M500 414h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#ffc233"/>
-<text x="750.0" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f3f7ef">44<tspan font-size="14" font-weight="400" fill="#a9c0b7" dx="8">2,6 kat</tspan></text>
-<text x="40.0" y="486" font-size="14" font-weight="400" text-anchor="start" fill="#a9c0b7">Kısa çubuk daha iyi. “Kat” değerleri Prompt + Unslop yöntemine göre. Her yöntem bir kez çalıştı.</text>
+<rect width="960" height="512" rx="10" fill="#161b22"/>
+<text x="40.0" y="58" font-size="29" font-weight="700" text-anchor="start" fill="#f0f6fc">Kahve dükkânı: <tspan fill="#4c9dff">Unobvious</tspan>’un maliyeti</text>
+<text x="40.0" y="94" font-size="29" font-weight="700" text-anchor="start" fill="#f0f6fc">2,7 katına, süresi 7,8 katına çıktı</text>
+<path d="M40 128h420" stroke="#30363d"/>
+<text x="40.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">Maliyet</text>
+<text x="40.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt + Unslop</text>
+<path d="M40 194h85.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-85.1z" fill="#656c76"/>
+<text x="139.1" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">$2.13<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="40.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M40 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="290.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">$5.73<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">2,7 kat</tspan></text>
+<path d="M500 128h420" stroke="#30363d"/>
+<text x="500.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">Süre</text>
+<text x="500.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt + Unslop</text>
+<path d="M500 194h26.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-26.9z" fill="#656c76"/>
+<text x="540.9" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">4.4 dk<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="500.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M500 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="750.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">34.3 dk<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">7,8 kat</tspan></text>
+<path d="M40 300h420" stroke="#30363d"/>
+<text x="40.0" y="330" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">Çıktı token</text>
+<text x="40.0" y="357" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt + Unslop</text>
+<path d="M40 366h65.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-65.8z" fill="#656c76"/>
+<text x="119.8" y="380" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">25,366<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="40.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M40 414h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="290.0" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">87,276<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">3,4 kat</tspan></text>
+<path d="M500 300h420" stroke="#30363d"/>
+<text x="500.0" y="330" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">API isteği</text>
+<text x="500.0" y="357" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt + Unslop</text>
+<path d="M500 366h88.7a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-88.7z" fill="#656c76"/>
+<text x="602.7" y="380" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">17<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="500.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M500 414h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="750.0" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">44<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">2,6 kat</tspan></text>
+<text x="40.0" y="486" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Kısa çubuk daha iyi. “Kat” değerleri Prompt + Unslop yöntemine göre. Her yöntem bir kez çalıştı.</text>
 </svg>

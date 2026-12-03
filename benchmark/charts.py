@@ -6,9 +6,9 @@ from pathlib import Path
 HERE = Path(__file__).parent
 # Claude Opus 5.5 API liste fiyatı, 1 milyon token başına dolar
 PRICE = {"girdi": 4, "cache_yazma_5dk": 5, "cache_yazma_1sa": 8, "cache_okuma": 0.2, "cikti": 20}
-COLOR = {"Unobvious": "#ffc233", "Unobvious + Ponytail": "#f0653f"}  # diğerleri: kıyas noktası
-BASE, BG, BAND, LINE = "#64857a", "#12302a", "#1b4038", "#2d544b"
-INK, MUTED = "#f3f7ef", "#a9c0b7"
+COLOR = {"Unobvious": "#4c9dff", "Unobvious + Ponytail": "#f0883e"}  # diğerleri: kıyas noktası
+BASE, BG, BAND, LINE = "#656c76", "#161b22", "#21262d", "#30363d"
+INK, MUTED = "#f0f6fc", "#9198a1"
 METRICS = [("Maliyet", lambda a: cost(a["token"]), lambda v: f"${v:.2f}"),
            ("Süre", lambda a: a["sure_sn"], lambda v: f"{v / 60:.1f} dk"),
            ("Çıktı token", lambda a: a["token"]["cikti"], lambda v: f"{v:,}"),
@@ -60,7 +60,7 @@ def chart(runs, title, out):
 
 def table(head, columns, groups, out):
     """groups: (başlık, satırlar); satır: (ad, renk, kalın mı, değerler). columns: (ad, sağ kenar, biçim, çubuk genişliği)."""
-    body = [text(40, 40, head[0], 15, MUTED), text(210, 40, head[1], 15, MUTED)]
+    body = [text(40, 40, head[0], 15, MUTED), text(240, 40, head[1], 15, MUTED)]
     body += [text(right, 40, name, 15, MUTED, end=True) for name, right, _, _ in columns]
     peak = [max(row[3][c] for _, rows in groups for row in rows) for c in range(len(columns))]
     y = 60
@@ -68,16 +68,25 @@ def table(head, columns, groups, out):
         body.append(f'<path d="M0 {y}h960" stroke="{LINE}"/>')
         for i, (label, color, bold, values) in enumerate(rows):
             if bold and len(rows) > 1:
-                body.append(f'<rect x="190" y="{y}" width="770" height="44" fill="{BAND}"/>')
+                body.append(f'<rect x="220" y="{y}" width="740" height="44" fill="{BAND}"/>')
             if i == 0:
                 body.append(text(40, y + 28, name, 17, bold=True))
-            body.append(text(210, y + 28, label, 16, bold=bold))
+            body.append(text(240, y + 28, label, 16, bold=bold))
             for c, (v, (_, right, fmt, width)) in enumerate(zip(values, columns)):
                 if width:
                     body.append(bar(right - 80 - width, y + 15, v / peak[c] * width, 14, color))
                 body.append(text(right, y + 28, fmt(v), 17, bold=bold, end=True))
             y += 44
     card(y + 14, body, out)
+
+
+def methods(rows, out):
+    body = [text(40, 40, "Yöntem", 15, MUTED), text(290, 40, "Ne demek?", 15, MUTED)]
+    for i, (name, meaning) in enumerate(rows):
+        y = 60 + 44 * i
+        body += [f'<path d="M0 {y}h960" stroke="{LINE}"/>', bar(40, y + 15, 14, 14, COLOR.get(name, BASE)),
+                 text(66, y + 28, name, 17, bold=True), text(290, y + 28, meaning)]
+    card(74 + 44 * len(rows), body, out)
 
 
 if __name__ == "__main__":
@@ -89,28 +98,31 @@ if __name__ == "__main__":
     money, minutes, tokens, requests = (fmt for _, _, fmt in METRICS)
     sums = lambda stages: [sum(f(a) for a in stages) for _, f, _ in METRICS]
     detail = [("Maliyet", 590, money, 100), ("Süre", 690, minutes, 0), ("Çıktı token", 815, tokens, 0), ("API isteği", 920, requests, 0)]
-    yellow, coral = COLOR.values()
+    blue, orange = COLOR.values()
     summary = []
     for test, name, title in (
-            ("test1", "1. Kahve dükkânı", [f"Kahve dükkânı: [{yellow}|Unobvious]’un maliyeti", "2,7 katına, süresi 7,8 katına çıktı"]),
-            ("test2", "2. Araç kiralama", [f"Araç kiralama: [{coral}|Ponytail], Unobvious’un", "maliyetini %23, süresini %53 düşürdü"])):
+            ("test1", "1. Kahve dükkânı", [f"Kahve dükkânı: [{blue}|Unobvious]’un maliyeti", "2,7 katına, süresi 7,8 katına çıktı"]),
+            ("test2", "2. Araç kiralama", [f"Araç kiralama: [{orange}|Ponytail], Unobvious’un", "maliyetini %23, süresini %53 düşürdü"])):
         runs = [r for r in data if r["test"] == test]
         chart(runs, title, f"{test}-maliyet.svg")
         groups, short = [], []
         for r in runs:
             color, stages = COLOR.get(r["yontem"], BASE), r["asamalar"]
             rows = [(a["ad"], color, False, sums([a])) for a in stages] if len(stages) > 1 else []
-            groups.append((r["yontem"], rows + [("Toplam", color, True, sums(stages))]))
+            groups.append((r["yontem"], rows + [("Toplam" if rows else stages[0]["ad"], color, True, sums(stages))]))
             if len(stages) > 2:  # eleştiri ve düzeltme turu alan oturum: özette ilk sürümü de göster
                 short += [(r["yontem"] + ", ilk sürüm", color, False, sums(stages[:1])[:2]),
                           (r["yontem"] + ", düzeltilmiş hâli", color, False, sums(stages)[:2])]
             else:
                 short.append((r["yontem"], color, False, sums(stages)[:2]))
         summary.append((name, short))
-        if test == "test1":  # test 2 tek turdu, aşaması yok; grafik aynı sayıları zaten gösteriyor
-            table(("Yöntem", "Aşama"), detail, groups, "test1-tablo.svg")
+        table(("Yöntem", "Aşama"), detail, groups, f"{test}-tablo.svg")
         print(f"\n**{name}**\n\n| Yöntem | Aşama | Maliyet | Süre | Çıktı token | API isteği |\n|---|---|--:|--:|--:|--:|")
         for method, rows in groups:
             for label, _, _, v in rows:
                 print(f"| {method} | {label} | " + " | ".join(f(x) for f, x in zip((money, minutes, tokens, requests), v)) + " |")
     table(("Test", "Yöntem"), [("Maliyet", 690, money, 110), ("Süre", 920, minutes, 110)], summary, "ozet-tablo.svg")
+    methods([("Sadece prompt", "Hiçbir skill kullanılmadı"),
+             ("Prompt + Unslop", "Site skill’siz yapıldı, sonra Unslop ile AI izleri temizlendi"),
+             ("Unobvious", "Site bu plugin ile yapıldı"),
+             ("Unobvious + Ponytail", "Site bu plugin ile, Ponytail açıkken yapıldı")], "yontemler-tablo.svg")

@@ -1,41 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" font-family="Bahnschrift,'DIN Alternate','Avenir Next','Segoe UI',system-ui,sans-serif">
-<rect width="960" height="338" rx="10" fill="#12302a"/>
-<text x="40.0" y="40" font-size="15" font-weight="400" text-anchor="start" fill="#a9c0b7">Test</text>
-<text x="210.0" y="40" font-size="15" font-weight="400" text-anchor="start" fill="#a9c0b7">Yöntem</text>
-<text x="690.0" y="40" font-size="15" font-weight="400" text-anchor="end" fill="#a9c0b7">Maliyet</text>
-<text x="920.0" y="40" font-size="15" font-weight="400" text-anchor="end" fill="#a9c0b7">Süre</text>
-<path d="M0 60h960" stroke="#2d544b"/>
-<text x="40.0" y="88" font-size="17" font-weight="700" text-anchor="start" fill="#f3f7ef">1. Kahve dükkânı</text>
-<text x="210.0" y="88" font-size="16" font-weight="400" text-anchor="start" fill="#f3f7ef">Prompt + Unslop</text>
-<path d="M500 75h35.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-35.2z" fill="#64857a"/>
-<text x="690.0" y="88" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">$2.13</text>
-<path d="M730 75h10.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10.1z" fill="#64857a"/>
-<text x="920.0" y="88" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">4.4 dk</text>
-<text x="210.0" y="132" font-size="16" font-weight="400" text-anchor="start" fill="#f3f7ef">Unobvious, ilk sürüm</text>
-<path d="M500 119h60.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-60.8z" fill="#ffc233"/>
-<text x="690.0" y="132" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">$3.51</text>
-<path d="M730 119h63.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-63.7z" fill="#ffc233"/>
-<text x="920.0" y="132" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">21.2 dk</text>
-<text x="210.0" y="176" font-size="16" font-weight="400" text-anchor="start" fill="#f3f7ef">Unobvious, düzeltilmiş hâli</text>
-<path d="M500 163h101.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-101.8z" fill="#ffc233"/>
-<text x="690.0" y="176" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">$5.73</text>
-<path d="M730 163h105.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-105.4z" fill="#ffc233"/>
-<text x="920.0" y="176" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">34.3 dk</text>
-<path d="M0 192h960" stroke="#2d544b"/>
-<text x="40.0" y="220" font-size="17" font-weight="700" text-anchor="start" fill="#f3f7ef">2. Araç kiralama</text>
-<text x="210.0" y="220" font-size="16" font-weight="400" text-anchor="start" fill="#f3f7ef">Sadece prompt</text>
-<path d="M500 207h57.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-57.6z" fill="#64857a"/>
-<text x="690.0" y="220" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">$3.33</text>
-<path d="M730 207h29.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.5z" fill="#64857a"/>
-<text x="920.0" y="220" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">10.5 dk</text>
-<text x="210.0" y="264" font-size="16" font-weight="400" text-anchor="start" fill="#f3f7ef">Unobvious</text>
-<path d="M500 251h106.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-106.0z" fill="#ffc233"/>
-<text x="690.0" y="264" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">$5.96</text>
-<path d="M730 251h106.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-106.0z" fill="#ffc233"/>
-<text x="920.0" y="264" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">34.5 dk</text>
-<text x="210.0" y="308" font-size="16" font-weight="400" text-anchor="start" fill="#f3f7ef">Unobvious + Ponytail</text>
-<path d="M500 295h80.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-80.4z" fill="#f0653f"/>
-<text x="690.0" y="308" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">$4.57</text>
-<path d="M730 295h47.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-47.6z" fill="#f0653f"/>
-<text x="920.0" y="308" font-size="17" font-weight="400" text-anchor="end" fill="#f3f7ef">16.2 dk</text>
+<rect width="960" height="338" rx="10" fill="#161b22"/>
+<text x="40.0" y="40" font-size="15" font-weight="400" text-anchor="start" fill="#9198a1">Test</text>
+<text x="240.0" y="40" font-size="15" font-weight="400" text-anchor="start" fill="#9198a1">Yöntem</text>
+<text x="690.0" y="40" font-size="15" font-weight="400" text-anchor="end" fill="#9198a1">Maliyet</text>
+<text x="920.0" y="40" font-size="15" font-weight="400" text-anchor="end" fill="#9198a1">Süre</text>
+<path d="M0 60h960" stroke="#30363d"/>
+<text x="40.0" y="88" font-size="17" font-weight="700" text-anchor="start" fill="#f0f6fc">1. Kahve dükkânı</text>
+<text x="240.0" y="88" font-size="16" font-weight="400" text-anchor="start" fill="#f0f6fc">Prompt + Unslop</text>
+<path d="M500 75h35.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-35.2z" fill="#656c76"/>
+<text x="690.0" y="88" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">$2.13</text>
+<path d="M730 75h10.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10.1z" fill="#656c76"/>
+<text x="920.0" y="88" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">4.4 dk</text>
+<text x="240.0" y="132" font-size="16" font-weight="400" text-anchor="start" fill="#f0f6fc">Unobvious, ilk sürüm</text>
+<path d="M500 119h60.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-60.8z" fill="#4c9dff"/>
+<text x="690.0" y="132" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">$3.51</text>
+<path d="M730 119h63.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-63.7z" fill="#4c9dff"/>
+<text x="920.0" y="132" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">21.2 dk</text>
+<text x="240.0" y="176" font-size="16" font-weight="400" text-anchor="start" fill="#f0f6fc">Unobvious, düzeltilmiş hâli</text>
+<path d="M500 163h101.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-101.8z" fill="#4c9dff"/>
+<text x="690.0" y="176" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">$5.73</text>
+<path d="M730 163h105.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-105.4z" fill="#4c9dff"/>
+<text x="920.0" y="176" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">34.3 dk</text>
+<path d="M0 192h960" stroke="#30363d"/>
+<text x="40.0" y="220" font-size="17" font-weight="700" text-anchor="start" fill="#f0f6fc">2. Araç kiralama</text>
+<text x="240.0" y="220" font-size="16" font-weight="400" text-anchor="start" fill="#f0f6fc">Sadece prompt</text>
+<path d="M500 207h57.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-57.6z" fill="#656c76"/>
+<text x="690.0" y="220" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">$3.33</text>
+<path d="M730 207h29.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.5z" fill="#656c76"/>
+<text x="920.0" y="220" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">10.5 dk</text>
+<text x="240.0" y="264" font-size="16" font-weight="400" text-anchor="start" fill="#f0f6fc">Unobvious</text>
+<path d="M500 251h106.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-106.0z" fill="#4c9dff"/>
+<text x="690.0" y="264" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">$5.96</text>
+<path d="M730 251h106.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-106.0z" fill="#4c9dff"/>
+<text x="920.0" y="264" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">34.5 dk</text>
+<text x="240.0" y="308" font-size="16" font-weight="400" text-anchor="start" fill="#f0f6fc">Unobvious + Ponytail</text>
+<path d="M500 295h80.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-80.4z" fill="#f0883e"/>
+<text x="690.0" y="308" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">$4.57</text>
+<path d="M730 295h47.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-47.6z" fill="#f0883e"/>
+<text x="920.0" y="308" font-size="17" font-weight="400" text-anchor="end" fill="#f0f6fc">16.2 dk</text>
 </svg>
