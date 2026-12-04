@@ -71,7 +71,7 @@ Kullanılan diğer plugin'ler: [Unslop](https://github.com/heydamir/unslop), [Po
 
 ### Test 1: Lale Kahve
 
-Tek sayfalık kahve dükkânı sitesi.
+Tek sayfalık kahve dükkânı sitesi. Lale Kahve kurgusaldır; adı, adresi ve Instagram hesabı örnektir, gerçek bir işletmeyle ilgisi yoktur.
 
 ![Test 1 ilk ekran: solda Prompt + Unslop, sağda Unobvious](benchmark/img/test1-ilk-ekran.webp)
 
@@ -189,3 +189,7 @@ Testlerdeki siteler kurgusal demodur. Fotoğraflar sitelerde kırpıldı veya d�
 - **Test 2, diğer:** Huseyinakbas63 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), Shadowgate ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/))
 
 Tam liste ve kaynak bağlantıları, isim şartı olmayan fotoğraflarla birlikte [CREDITS.md](benchmark/CREDITS.md) içinde.
+
+## Lisans
+
+Plugin'in kodu ve metinleri [MIT](LICENSE) lisanslıdır. `benchmark/img/` içindeki ekran görüntüleri (`.webp`) bunun dışındadır: içlerindeki fotoğraflar kendi lisanslarına tabidir, ayrıntılar [CREDITS.md](benchmark/CREDITS.md) içinde.
