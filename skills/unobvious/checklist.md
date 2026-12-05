@@ -1,31 +1,31 @@
-# Test Listesi
+# Test Checklist
 
-Her maddeyi **geçti / kaldı / ölçülmedi** olarak işaretle. Ölçmediğin şeye geçti deme.
+Mark each item **passed / failed / not measured**. Don't call something passed if you didn't measure it.
 
-## Tasarım (ekran görüntüsüne bakarak)
-- [ ] Ana fikir hero dışında iki, en fazla üç bölümü kuruyor; kalan bölümler zorla aynı benzetmeye bağlanmamış
-- [ ] Rakip testi: hero ve fikrin kurduğu bölümler aynı sektördeki bir rakibe olduğu gibi taşınamaz
-- [ ] Fikir yazıyı zorlaştırmıyor, fotoğrafı kapatmıyor; ilk ekrandan ne sitesi olduğu hemen anlaşılıyor
-- [ ] Hero'dan sonra da ritim değişiyor; bölümler aynı başlık + paragraf + görsel kalıbıyla açılmıyor
-- [ ] Sayfada gerçek fotoğraf var; görsel malzemenin tamamı kodla çizilmiş değil
-- [ ] Metin gündelik konuşma gibi; esprili veya özlü söz gibi cümle en fazla iki tane
-- [ ] Fotoğraflar net, iyi kırpılmış, ışık ve renkleri uyumlu; kadrajda dikkat dağıtan nesne yok
-- [ ] Fikir, palet, fontlar ve hero sektör notundaki önceki projelerle aynı değil
+## Design (by looking at screenshots)
+- [ ] The main idea builds two, at most three, sections besides the hero; the other sections aren't forced onto the same metaphor
+- [ ] Rival test: the hero and the sections the idea builds can't be moved as-is to a competitor in the same sector
+- [ ] The idea doesn't make text hard to read or cover photos; the first screen shows right away what the site is about
+- [ ] The rhythm keeps changing after the hero; sections don't all open with the same heading + paragraph + image pattern
+- [ ] The page has real photos; its visual material isn't all drawn in code
+- [ ] Copy reads like everyday speech; at most two witty or aphorism-like lines
+- [ ] Photos are sharp, well cropped, with matching light and colors; nothing distracting in the frame
+- [ ] Idea, palette, fonts and hero differ from earlier projects in the sector notes
 
-## Dürüstlük
-- [ ] Doğrulanabilir her iddia kullanıcıdan geliyor ya da sayfada örnek olarak işaretli
-- [ ] Gerçekmiş gibi duran uydurma yorum, kişi adı, fiyat veya rakam yok
-- [ ] Form gerçekte ne yapıyorsa onu söylüyor
+## Honesty
+- [ ] Every verifiable claim comes from the user or is marked as a sample on the page
+- [ ] No invented reviews, names, prices or figures that look real
+- [ ] The form says what it really does
 
-## Çalışma
-- [ ] 390, 768, 1024, 1440 ve 1920 px'te yatay kaydırma, kayan veya üst üste binen öğe yok (`scrollWidth > clientWidth`)
-- [ ] Menü, bağlantılar, form ve hata mesajları çalışıyor; menü Esc ile kapanıyor
-- [ ] Konsolda hata, kırık görsel yok
-- [ ] İlk ekran dışındaki görseller `loading="lazy"`; görsellerde `width` / `height` var
+## Working
+- [ ] No horizontal scroll, shifted or overlapping elements at 390, 768, 1024, 1440 and 1920 px (`scrollWidth > clientWidth`)
+- [ ] Menu, links, form and error messages work; the menu closes with Esc
+- [ ] No console errors or broken images
+- [ ] Images below the first screen use `loading="lazy"`; images have `width` / `height`
 
-## Erişilebilirlik ve SEO
-- [ ] Metin kontrastı en az 4.5:1 (büyük başlıkta 3:1)
-- [ ] Mobilde bağlantı ve düğmeler en az 44 px yüksek (paragraf içi bağlantılar hariç)
-- [ ] Klavyeyle gezilebiliyor, focus görünür; form alanlarında `label`, görsellerde `alt` var
-- [ ] `prefers-reduced-motion` açıkken içerik eksiksiz görünüyor
-- [ ] Tek `h1`, sıralı başlıklar, anlamlı `title` ve meta description
+## Accessibility and SEO
+- [ ] Text contrast at least 4.5:1 (3:1 for large headings)
+- [ ] On mobile, links and buttons are at least 44 px tall (except links inside paragraphs)
+- [ ] Keyboard navigation works with visible focus; form fields have `label`, images have `alt`
+- [ ] With `prefers-reduced-motion` on, all content still shows
+- [ ] One `h1`, headings in order, a meaningful `title` and meta description

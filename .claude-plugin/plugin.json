@@ -1,8 +1,8 @@
 {
   "name": "unobvious",
-  "version": "0.4.1",
-  "description": "Zevkini ve önceki projeleri hatırlayan, ana fikri kilit bölümlere işleyen, bilgi uydurmayan web tasarımı; kısa test listesi ve bağımsız eleştirmenle.",
+  "version": "0.5.0",
+  "description": "Web design that drops the first obvious idea, remembers your taste and past projects, never invents facts, and comes with a short test checklist and an independent critic.",
   "license": "MIT",
-  "keywords": ["web-design", "ui", "ux", "landing-page", "turkish"],
+  "keywords": ["web-design", "ui", "ux", "landing-page", "design-critic"],
   "types": "./types/index.d.ts"
 }

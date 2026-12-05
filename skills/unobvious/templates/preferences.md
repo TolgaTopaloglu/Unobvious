@@ -1,22 +1,22 @@
-# Kişisel Tasarım Tercihlerim
+# My Design Preferences
 
-Bu dosya `~/.claude/unobvious/preferences.md` olarak kopyalanır ve kullanıcı doldurur. Skill her projede okur.
-Boş bölümleri atla. Bir tercih rakip analiziyle çelişiyorsa ikisini de kullanıcıya göster, kullanıcı seçsin.
+This file is copied to `~/.claude/unobvious/preferences.md` and filled in by the user. The skill reads it on every project.
+Skip empty sections. If a preference conflicts with the competitor research, show both to the user and let them choose.
 
-## Beğendiğim siteler
-<!-- ör. - linear.app — sade tipografi, az renk -->
+## Sites I like
+<!-- e.g. - linear.app — simple typography, few colors -->
 
-## Sevmediklerim
-<!-- ör. - Fazla yuvarlak köşeler -->
+## Things I dislike
+<!-- e.g. - Overly rounded corners -->
 
-## Tercih ettiğim fontlar
-<!-- ör. - Başlık: Fraunces, Gövde: Inter -->
+## Fonts I prefer
+<!-- e.g. - Headings: Fraunces, body: Inter -->
 
-## Tercih ettiğim renkler / kaçındığım renkler
-<!-- ör. - Toprak tonları seviyorum, neon renklerden kaçın -->
+## Colors I prefer / avoid
+<!-- e.g. - I like earth tones, avoid neon colors -->
 
-## Teknik tercihler
-<!-- ör. - Sade HTML/CSS tercih ederim; framework sadece gerekiyorsa -->
+## Technical preferences
+<!-- e.g. - I prefer plain HTML/CSS; a framework only when needed -->
 
-## Diğer
-<!-- ör. - Her sitede Türkçe ve gerçekçi metin olsun -->
+## Other
+<!-- e.g. - Realistic copy in my language on every site -->
