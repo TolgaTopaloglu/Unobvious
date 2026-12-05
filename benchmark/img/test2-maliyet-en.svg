@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="608" viewBox="0 0 960 608" font-family="Bahnschrift,'DIN Alternate','Avenir Next','Segoe UI',system-ui,sans-serif">
+<rect width="960" height="608" rx="10" fill="#161b22"/>
+<text x="40.0" y="58" font-size="29" font-weight="700" text-anchor="start" fill="#f0f6fc">Car rental: <tspan fill="#f0883e">Ponytail</tspan> cut Unobvious’s</text>
+<text x="40.0" y="94" font-size="29" font-weight="700" text-anchor="start" fill="#f0f6fc">cost by 23% and time by 53%</text>
+<path d="M40 128h420" stroke="#30363d"/>
+<text x="40.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">Cost</text>
+<text x="40.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt only</text>
+<path d="M40 194h130.3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-130.3z" fill="#656c76"/>
+<text x="184.3" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">$3.33<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="40.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M40 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="290.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">$5.96<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">1.8×</tspan></text>
+<text x="40.0" y="281" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious + Ponytail</text>
+<path d="M40 290h180.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-180.2z" fill="#f0883e"/>
+<text x="234.2" y="304" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">$4.57<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">1.4×</tspan></text>
+<path d="M500 128h420" stroke="#30363d"/>
+<text x="500.0" y="158" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">Time</text>
+<text x="500.0" y="185" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt only</text>
+<path d="M500 194h69.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-69.2z" fill="#656c76"/>
+<text x="583.2" y="208" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">10.5 min<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="500.0" y="233" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M500 242h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="750.0" y="256" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">34.5 min<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">3.3×</tspan></text>
+<text x="500.0" y="281" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious + Ponytail</text>
+<path d="M500 290h108.5a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-108.5z" fill="#f0883e"/>
+<text x="622.5" y="304" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">16.2 min<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">1.5×</tspan></text>
+<path d="M40 348h420" stroke="#30363d"/>
+<text x="40.0" y="378" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">Output tokens</text>
+<text x="40.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt only</text>
+<path d="M40 414h141.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-141.1z" fill="#656c76"/>
+<text x="195.1" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">72,057<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="40.0" y="453" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M40 462h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="290.0" y="476" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">119,157<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">1.7×</tspan></text>
+<text x="40.0" y="501" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious + Ponytail</text>
+<path d="M40 510h171.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-171.2z" fill="#f0883e"/>
+<text x="225.2" y="524" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">87,000<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">1.2×</tspan></text>
+<path d="M500 348h420" stroke="#30363d"/>
+<text x="500.0" y="378" font-size="19" font-weight="700" text-anchor="start" fill="#f0f6fc">API requests</text>
+<text x="500.0" y="405" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Prompt only</text>
+<path d="M500 414h101.9a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-101.9z" fill="#656c76"/>
+<text x="615.9" y="428" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">15<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8"></tspan></text>
+<text x="500.0" y="453" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious</text>
+<path d="M500 462h236.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-236.0z" fill="#4c9dff"/>
+<text x="750.0" y="476" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">34<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">2.3×</tspan></text>
+<text x="500.0" y="501" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Unobvious + Ponytail</text>
+<path d="M500 510h137.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-137.2z" fill="#f0883e"/>
+<text x="651.2" y="524" font-size="18" font-weight="700" text-anchor="start" fill="#f0f6fc">20<tspan font-size="14" font-weight="400" fill="#9198a1" dx="8">1.3×</tspan></text>
+<text x="40.0" y="582" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Shorter bars are better. “×” values are relative to Prompt only. Each method ran once.</text>
+</svg>
